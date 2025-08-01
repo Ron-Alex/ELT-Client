@@ -1,0 +1,35 @@
+#Article{
+    width: 25vw;
+    margin: 2em;
+    border: 1px solid black;
+    /* padding: 1em; */
+}
+
+.dark #Article {
+    border: 1px solid white;
+}
+
+@media (min-width: 1900px){
+    #Article{
+        width: calc((100% / 3) - 80px)
+    }
+}
+
+@media (max-width: 1900px){
+    #Article{
+        width: calc((100% / 2) - 80px)
+
+    }
+}
+
+/* @media (max-width: 1200px){
+    #Article{
+        width: calc((100%) - 80px)
+    }
+}
+
+@media (max-width: 768px){
+    #Article{
+        width: calc((100%) - 80px)
+    }
+} */

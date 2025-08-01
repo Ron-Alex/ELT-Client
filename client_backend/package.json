@@ -1,0 +1,18 @@
+{
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@types/express": "^5.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "knex": "^3.1.0",
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3",
+    "tsx": "^4.20.3"
+  },
+  "scripts": {
+    "start": "nodemon --exec npx tsx ./index.ts",
+    "dev": "node ./index.js"
+  }
+}

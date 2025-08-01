@@ -1,0 +1,14 @@
+#nav_Bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 10;
+}
+
+.dark #nav_Bar{
+  background-color: #0a0a0a;
+}
+
+.light #nav_Bar{
+  background-color: white;
+}
