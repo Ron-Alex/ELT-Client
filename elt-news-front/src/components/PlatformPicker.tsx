@@ -1,7 +1,16 @@
 import ItemToggler from "./assets/ItemToggler";
 import { useState } from "react";
 
-function PlatformPicker(){
+function PlatformPicker({platforms, setPlatforms}: any){
+
+    function handleToggle(name: string, isChecked: boolean){
+        if(isChecked){
+            setPlatforms([...platforms, name]);
+        }
+        else{
+            setPlatforms(platforms.filter((platform: string) => platform !== name))
+        }
+    }
 
     return(
     <>
@@ -12,10 +21,10 @@ function PlatformPicker(){
                 </h3>
             </div>
             <div>
-                    <ItemToggler name={"CNN"} />
-                    <ItemToggler name={"NBC"} />
-                    <ItemToggler name={"NPR"} />
-                    <ItemToggler name={"TLDR"} />
+                    <ItemToggler name={"CNN"} isChecked={platforms.includes("CNN")} onToggle={handleToggle}/>
+                    <ItemToggler name={"NBC"} isChecked={platforms.includes("NBC")} onToggle={handleToggle}/>
+                    <ItemToggler name={"NPR"} isChecked={platforms.includes("NPR")} onToggle={handleToggle}/>
+                    <ItemToggler name={"TLDR"} isChecked={platforms.includes("TLDR")} onToggle={handleToggle}/>
             </div>
         </div> 
     </>

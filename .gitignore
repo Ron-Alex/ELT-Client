@@ -30,3 +30,5 @@ components.json
 /generated/prisma
 
 .env
+
+*.js
