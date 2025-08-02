@@ -1,13 +1,25 @@
+@import url('../ui/fonts.css');
+
 #Article{
     width: 25vw;
     margin: 2em;
     border: 1px solid black;
+    transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
     /* padding: 1em; */
+}
+
+#Article:hover{
+    transform: scale(1.05);
 }
 
 .dark #Article {
     border: 1px solid white;
 }
+
+#title:hover{
+    text-decoration: underline;
+}
+
 
 @media (min-width: 1900px){
     #Article{
@@ -21,6 +33,8 @@
 
     }
 }
+
+
 
 /* @media (max-width: 1200px){
     #Article{

@@ -20,4 +20,4 @@ function ItemToggler({name, isChecked, onToggle}: any){
     )
 }
 
-export default ItemToggler;
+export default ItemToggler; 
